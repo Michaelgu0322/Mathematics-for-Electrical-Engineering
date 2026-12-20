@@ -16,8 +16,7 @@ The material is organized sequentially by prerequisite and course progression:
 - **`04-complex-analysis/`** — Complex functions, Cauchy–Riemann equations, contour integration, Laurent series, and residues
   - Based on *Kreyszig, Advanced Engineering Mathematics*
 - **`05-probability-and-random-process/`** — *(in progress)*
-- **`exams/`** — Tiered problem sets and past exam references (Korea University, KAIST, Hanyang University, and National Taiwan University)
-- **`texmf/`** — Shared LaTeX preamble and formatting files
+- **`exams/`** — Tiered problem sets and past exam references (mostly Korea University, including KAIST, Hanyang University, and National Taiwan University)
 
 ## Format & Usage Notes
 
