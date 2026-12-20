@@ -7,7 +7,8 @@ Personal LaTeX notes, handouts, and past exam collections compiled for undergrad
 
 The material is organized sequentially by prerequisite and course progression:
 
-- **`01-calculus/`**   [Open 01-Calculus branch](https://github.com/Michaelgu0322/Mathematics-for-Electrical-Engineering/tree/01-Calculus)
+- **`01-calculus/`**
+  [Open 01-Calculus branch](https://github.com/Michaelgu0322/Mathematics-for-Electrical-Engineering/tree/01-Calculus)
   — Core single- and multivariable calculus
   - Based on *Stewart Calculus*
   - Chapter notes and practice handouts
