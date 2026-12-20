@@ -7,21 +7,16 @@ Personal LaTeX notes, handouts, and past exam collections compiled for undergrad
 
 The material is organized sequentially by prerequisite and course progression:
 
-- **`01-calculus/`**
-  [Open 01-Calculus branch](https://github.com/Michaelgu0322/Mathematics-for-Electrical-Engineering/tree/01-Calculus)
-  — Core single- and multivariable calculus
-  - Based on *Stewart Calculus*
+- **`01-calculus/`** — Core single- and multivariable calculus
+  - Based on *Stewart, Calculus*
   - Chapter notes and practice handouts
-- **`02-differential-equations/`**
-  — Ordinary differential equations and applications *(in progress)*
-- **`03-linear-algebra/`**
-  — Vectors, matrices, linear systems, and eigenvalues
-- **`04-complex-analysis/`**
-  — Complex functions, Cauchy–Riemann equations, contour integration, Laurent series, and residues
-- **`05-probability-and-random-process/`**
-  — *(in progress)*
-- **`exams/`** — Tiered problem sets and past exam references (Korea University, KAIST, Hanyang University, and National Taiwan University)
-- **`texmf/`** — Shared LaTeX preamble and formatting files
+- **`02-differential-equations/`** — Ordinary differential equations and applications *(in progress)*
+- **`03-linear-algebra/`** — Vectors, matrices, linear systems, and eigenvalues
+  - Based on *Gilbert Strang, Linear Algebra and Its Applications*
+- **`04-complex-analysis/`** — Complex functions, Cauchy–Riemann equations, contour integration, Laurent series, and residues
+  - Based on *Kreyszig, Advanced Engineering Mathematics*
+- **`05-probability-and-random-process/`** — *(in progress)*
+- **`exams/`** — Tiered problem sets and past exam references (mostly Korea University, including KAIST, Hanyang University, and National Taiwan University)
 
 ## Format & Usage Notes
 
