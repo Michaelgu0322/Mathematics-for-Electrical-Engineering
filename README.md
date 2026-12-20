@@ -10,6 +10,7 @@ The material is organized sequentially by prerequisite and course progression:
 - **`01-calculus/`** — Core single- and multivariable calculus
   - Based on *Stewart Calculus*
   - Chapter notes and practice handouts
+  [Open 01-Calculus branch](https://github.com/Michaelgu0322/Mathematics-for-Electrical-Engineering/tree/01-Calculus)
 - **`02-differential-equations/`** — Ordinary differential equations and applications *(in progress)*
 - **`03-linear-algebra/`** — Vectors, matrices, linear systems, and eigenvalues
 - **`04-complex-analysis/`** — Complex functions, Cauchy–Riemann equations, contour integration, Laurent series, and residues
