@@ -8,7 +8,7 @@ Personal LaTeX notes, handouts, and past exam collections compiled for undergrad
 The material is organized sequentially by prerequisite and course progression:
 
 - **`01-calculus/`** — Core single- and multivariable calculus
-  - Based on *Stewart Calculus*
+  - Based on *Stewart, Calculus*
   - Chapter notes and practice handouts
 - **`02-differential-equations/`** — Ordinary differential equations and applications *(in progress)*
 - **`03-linear-algebra/`** — Vectors, matrices, linear systems, and eigenvalues
